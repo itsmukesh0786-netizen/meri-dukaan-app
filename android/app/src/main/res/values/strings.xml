@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Meri Dukaan</string>
+    <string name="title_activity_main">Meri Dukaan</string>
+    <string name="package_name">com.meridukaan.app</string>
+    <string name="custom_url_scheme">com.meridukaan.app</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">मेरी दुकान</string>
+    <string name="dashboard">डैशबोर्ड</string>
+    <string name="billing">बिलिंग</string>
+    <string name="stock">स्टॉक</string>
+    <string name="customers">ग्राहक</string>
+    <string name="expenses">खर्च</string>
+    <string name="reports">रिपोर्ट्स</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="currency_symbol">₹</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "मेरी दुकान (Meri Dukaan)",
+  "description": "दुकानदारों के लिए संपूर्ण ऑफलाइन बिलिंग, स्टॉक, ग्राहक उधार, खर्च और रिपोर्ट मैनेजमेंट ऐप।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

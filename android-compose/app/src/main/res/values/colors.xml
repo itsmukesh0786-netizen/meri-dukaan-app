@@ -1,0 +1,10 @@
+<resources>
+    <color name="primary">#15803D</color>
+    <color name="primary_dark">#14532D</color>
+    <color name="primary_container">#DCFCE7</color>
+    <color name="on_primary_container">#14532D</color>
+    <color name="secondary">#166534</color>
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#DC2626</color>
+</resources>
